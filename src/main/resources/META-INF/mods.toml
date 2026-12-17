@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="parasita"
+version="${file.jarVersion}"
+displayName="PARASITA"
+authors="Projeto PARASITA"
+description='''Um simbionte alienigena que evolui e protege seu hospedeiro.'''
+[[dependencies.parasita]]
+modId="forge"
+mandatory=true
+versionRange="[47.2.0,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.parasita]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"
